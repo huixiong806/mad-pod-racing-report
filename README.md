@@ -18,7 +18,7 @@ When V8.97-Skip finished evaluation, Timya ranked first in Legend with 52.62 poi
 
 接下来 Astra 查出了多个严重bug，包括但不限于验证集严重泄露，实战拿不到的对手技能信息泄露到训练中等，修复重训后迅速达到第五名左右。
 
-随后，GPT 6.3 Astra 发布，开始展示神力，提出并验证了多种我此前完全没有接触过的方法。到这个阶段，项目的技术复杂度已经超出了我的理解范围，我对其中大多数方法的了解，来自 AI 写的研究报告 + 现学。
+随后，GPT 6.3 Astra 发布，向我展示了什么是 Attention Is All You Need。最后我看明白了技术报告里的方法，也看不明白怎么想到这些的。
 
 最终，成功达到了 Legend 第一名，可喜可贺！
 
