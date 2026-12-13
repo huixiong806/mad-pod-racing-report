@@ -6,6 +6,14 @@
 
 When V8.97-Skip finished evaluation, Timya ranked first in Legend with 52.62 points. FrancoisB was second with 50.90, just 1.72 points behind. The report takes a closer look at their head-to-head races.
 
+## Legend 天梯快照 · Legend leaderboard
+
+2026 年 12 月 13 日，Timya 以 **53.41** 分继续位居榜首，领先第二名 FrancoisB（50.92 分）2.49 分。
+
+On December 13, 2026, Timya held first place with **53.41** points, 2.49 points ahead of FrancoisB (50.92).
+
+![2026-12-13 CodinGame Mad Pod Racing Legend leaderboard — Timya #1 (53.41), FrancoisB #2 (50.92)](./assets/images/leaderboard_20261213.png)
+
 ## 参与者采访-人类篇
 
 2026年11月29日项目启动，以冲击 Legend 第一为目标。
